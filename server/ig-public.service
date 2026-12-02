@@ -1,0 +1,11 @@
+[Unit]
+Description=Public place for Instagram upload copies 
+After=network.target
+
+[Service]
+User=YOUR_USER
+ExecStart=/usr/bin/python3 /home/YOUR_USER/opt/ig_public/public_server.py --root /home/YOUR_USER/ig_public --port 8091
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

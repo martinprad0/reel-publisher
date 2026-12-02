@@ -1,0 +1,4 @@
+work/
+projects/*.json
+__pycache__/
+*.pyc
